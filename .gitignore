@@ -1,0 +1,12 @@
+# Obsidian system files
+.obsidian/workspace.json
+.obsidian/plugins/
+.obsidian/snippets/
+.obsidian/themes/
+.obsidian/app.json
+.DS_Store
+Thumbs.db
+
+# Backups or temporary
+*.tmp
+*.bak
